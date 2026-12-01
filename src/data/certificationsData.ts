@@ -8,7 +8,18 @@ export interface CertificationItem {
   id: string;
   title: string;
   issuer: string;
+  institution?: string;
+  department?: string;
+  location?: string;
+  fullLocation?: string;
+  duration?: string;
+  fullDuration?: string;
+  internshipPeriod?: string;
+  domain?: string;
+  participant?: string;
   issueDate: string;
+  dateLabel?: string;
+  eventDate?: string;
   category: 
     | "Artificial Intelligence"
     | "Machine Learning"
@@ -20,13 +31,18 @@ export interface CertificationItem {
     | "Technical Badges"
     | "Other Certifications"
     | "Hackathon";
+  categoryLabel?: string;
+  secondaryCategories?: CertificationItem["category"][];
   description: string;
+  achievement?: string;
+  achievementBadge?: string;
+  certificateType?: string;
   credentialId?: string;
   verificationUrl?: string;
   pdfUrl?: string;
   event?: string;
   image: string;
-  badgeType?: "Certificate" | "Badge" | "Internship Completion" | "Training Program" | "Certificate of Participation" | "National Level Hackathon";
+  badgeType?: "Certificate" | "Badge" | "Internship Completion" | "Training Program" | "Certificate of Participation" | "National Level Hackathon" | "Participation" | "Completed";
   skillsLearned: string[];
 }
 
@@ -62,6 +78,59 @@ export const certificationsData: CertificationItem[] = [
       "Collaborative Problem Solving",
       "Full-Stack Innovation",
       "Hackathon Architecture & Pitch"
+    ]
+  },
+  {
+    id: "hackathon-2026-nandha",
+    title: "Hackathon'26 – Final Round Participant",
+    issuer: "Nandha Engineering College",
+    institution: "Nandha Engineering College (Autonomous)",
+    department: "Computer Science and Engineering (CSE)",
+    event: "Hackathon'26",
+    issueDate: "February 2026",
+    eventDate: "5 February 2026",
+    category: "Hackathon",
+    badgeType: "Participation",
+    achievementBadge: "FINAL ROUND",
+    certificateType: "Certificate of Participation",
+    achievement: "Successfully reached the Final Round of Hackathon'26.",
+    description:
+      "Participated in Hackathon'26 organized at Nandha Engineering College (Autonomous), demonstrating technical knowledge, teamwork, innovation and problem-solving abilities. Successfully advanced to the final round of the hackathon.",
+    image: "/certificates/hackathon-2026-nandha.jpeg",
+    skillsLearned: [
+      "Problem Solving",
+      "Teamwork & Collaboration",
+      "Innovation",
+      "Technical Prototyping"
+    ]
+  },
+  {
+    id: "ats-generative-ai-internship-2026",
+    title: "Generative Artificial Intelligence Internship",
+    issuer: "Accent Techno Soft (ATS)",
+    location: "Coimbatore, Tamil Nadu",
+    fullLocation: "Coimbatore, Tamil Nadu, India",
+    domain: "Generative Artificial Intelligence (GenAI)",
+    duration: "15 Days",
+    fullDuration: "15-Day Internship",
+    internshipPeriod: "23 June 2026 – 09 July 2026",
+    participant: "Darsani Priya RJ",
+    issueDate: "11 July 2026",
+    dateLabel: "Issued",
+    category: "Internship",
+    categoryLabel: "Internship / Generative AI",
+    secondaryCategories: ["Generative AI"],
+    badgeType: "Completed",
+    achievementBadge: "GENAI INTERNSHIP",
+    certificateType: "Certificate of Completion",
+    description:
+      "Successfully completed a 15-day internship training program in Generative Artificial Intelligence at Accent Techno Soft (ATS), Coimbatore, gaining exposure to Generative AI concepts, emerging AI technologies and practical learning through structured internship training.",
+    image: "/certificates/ats-generative-ai-internship-2026.jpeg",
+    skillsLearned: [
+      "Generative Artificial Intelligence",
+      "Generative AI Concepts",
+      "Emerging AI Technologies",
+      "Structured Internship Training"
     ]
   },
   {
