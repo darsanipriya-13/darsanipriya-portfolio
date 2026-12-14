@@ -1,7 +1,7 @@
-# 👩‍💻 Darsani Priya – Personal Portfolio  darsanipriya-portfolio.vercel.app
+# 👩‍💻 Darsani Priya – Personal Portfolio  
 
 Welcome to my personal portfolio repository!
-
+darsanipriya-portfolio.vercel.app
 I'm a Third-Year Computer Science and Engineering student passionate about building innovative, technology-driven solutions. This portfolio highlights my technical expertise, hands-on projects, certifications, achievements, and continuous learning journey.
 
  ✨ What's Inside?
